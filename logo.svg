@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="256" y2="256" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#242428"/>
+      <stop offset="0.55" stop-color="#101013"/>
+      <stop offset="1" stop-color="#060608"/>
+    </linearGradient>
+    <clipPath id="rr">
+      <rect width="256" height="256" rx="58"/>
+    </clipPath>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(198 46) rotate(132) scale(200)">
+      <stop stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fg" x1="4" y1="4" x2="28" y2="28" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#a1a1aa"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.2" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="256" height="256" rx="58" fill="url(#bg)"/>
+  <g clip-path="url(#rr)">
+    <rect width="256" height="256" fill="url(#glow)"/>
+  </g>
+  <rect x="1.5" y="1.5" width="253" height="253" rx="56.5" stroke="#ffffff" stroke-opacity="0.16" stroke-width="3"/>
+  <g filter="url(#soft)"><g transform="translate(51.2 40.4) scale(6)">
+    <path d="M5 4.5L2.6 8.4M9.4 3.4L7 7.3M13.6 4.4L11.7 7.5" stroke="#cbd5e1" stroke-width="1.9" stroke-linecap="round" opacity="0.75"/>
+    <circle cx="19.5" cy="6.5" r="2.1" stroke="url(#fg)" stroke-width="2.1"/>
+    <path d="M19.5 8.9V19.4A6.4 6.4 0 0 1 6.7 19.4V15.8" stroke="url(#fg)" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M4.6 17.6L6.7 14.6L8.8 17.6" stroke="url(#fg)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></g>
+</svg>
